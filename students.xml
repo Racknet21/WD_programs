@@ -2,17 +2,17 @@
 <?xml-stylesheet type="text/xsl" href="students.xsl"?>
 <students>
     <student>
-        <name>Rahul Sharma</name>
-        <rollno>101</rollno>
+        <name>Amit Kapoor</name>
+        <rollno>106</rollno>
         <course>Computer Science</course>
     </student>
     <student>
-        <name>Priya Singh</name>
-        <rollno>102</rollno>
+        <name>Priya Walke</name>
+        <rollno>189</rollno>
         <course>Information Technology</course>
     </student>
     <student>
-        <name>Amit Patel</name>
+        <name>Rahul Patel</name>
         <rollno>103</rollno>
         <course>Electronics</course>
     </student>
